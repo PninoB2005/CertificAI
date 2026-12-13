@@ -1,0 +1,49 @@
+# Root-level ignores. Backend- and frontend-specific ignores live in their
+# respective subdirectory .gitignore files.
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+*.swp
+.vscode/*
+!.vscode/extensions.json
+
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Kiro
+.kiro/
+
+# Temporary test outputs and diagnostics
+*_out.txt
+*_result.txt
+*_status.txt
+*_live.txt
+*_check*.txt
+*_batch*.txt
+full_suite*.txt
+prop*.txt
+diag*.txt
+build_final.txt
+
+# Temporary reports
+*.log
+*.tmp
+
+*_tail.txt
+
+*.txt
+*.xml
+
+
+!requirements.txt
+
+!backend/requirements.txt
+!backend/requirements-dev.txt
+
+backend/_run33*.py

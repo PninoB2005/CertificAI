@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certificai-backend"
+version = "0.1.0"
+description = "CertificAI backend: academic Certificate Authority API (FastAPI + SQLAlchemy + PostgreSQL)."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
+
+[tool.hypothesis]
+# Property-based tests run >=100 examples each per the testing strategy.
